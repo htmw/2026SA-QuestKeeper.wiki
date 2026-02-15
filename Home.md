@@ -30,7 +30,7 @@ A description what the project is.
     <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Shariah.jpeg" width="250"><br />
       Shariah Allen<br />
       (<a href="mailto:sa37904n@pace.edu">sa37904n@pace.edu</a>)<br />
-      (<a href="mailto:another email">another email</a>)<br />
+      (<a href="mailto:shariahmallen@gmail.com">shariahmallen@gmail.com</a>)<br />
       QA Engineer / Developer
     </td>
   </tr>
