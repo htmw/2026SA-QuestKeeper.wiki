@@ -95,7 +95,7 @@ For icons please refer - https://devicon.dev
 ***
 
 
-# CS691 - Fall 2026 Deliverables
+# Deliverables
 
 
 ## Presentations (Sprint Reviews)
