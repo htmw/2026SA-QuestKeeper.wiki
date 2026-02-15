@@ -1,4 +1,4 @@
-QuestKeeper Wiki - Pace University Capstone Project
+# QuestKeeper Wiki - Pace University Capstone Project
 
 # Project Description
 
