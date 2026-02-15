@@ -22,7 +22,7 @@ A description what the project is.
       Project Manager / Developer
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Anthony.jpg" height="50" width="250"><br />
+      <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Anthony.jpg" height="80" width="250"><br />
  
       Anthony Piombino<br />
       (<a href="mailto:ap08838n@pace.edu">ap08838n@pace.edu</a>)<br />
