@@ -76,8 +76,12 @@ We can describe it or insert the picture/s
       Python<br />
     </td>
     <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" title="Unity" alt="Unity" width="120" height="120"/><br />
+      Unity<br />
+    </td>
+    <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" title="csharp" alt="csharp" width="120" height="120"/><br />
-      C#<br />
+      C#<br />          
     </td>
   </tr>
   <tr>
