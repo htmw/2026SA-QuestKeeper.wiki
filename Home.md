@@ -50,10 +50,6 @@ A description what the project is.
       (<a href="mailto:another email">another email</a>)<br />
       Developer
     </td>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/QuestKeeper.png" width="250"><br />
-      <br />
-    </td>
   </tr>
 </table>
 
