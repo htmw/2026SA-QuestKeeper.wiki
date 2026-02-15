@@ -38,7 +38,7 @@ A description what the project is.
     </td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
+    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Johnny.jpeg" width="250"><br />
       Johnny Brayman<br />
       (<a href="jb68151n@pace.edu">jb68151n@pace.edu</a>)<br />
       (<a href="mailto:another email">another email</a>)<br />
