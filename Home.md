@@ -34,7 +34,7 @@ A description what the project is.
       Shariah Allen<br />
       (<a href="mailto:sa37904n@pace.edu">sa37904n@pace.edu</a>)<br />
       (<a href="mailto:shariahmallen@gmail.com">shariahmallen@gmail.com</a>)<br />
-      QA Engineer / Developer
+      Game Developer and AI Engineer
     </td>
   </tr>
   <tr>
@@ -42,13 +42,13 @@ A description what the project is.
       Johnny Brayman<br />
       (<a href="jb68151n@pace.edu">jb68151n@pace.edu</a>)<br />
       (<a href="mailto:jhbrayman@gmail.com">jhbrayman@gmail.com</a>)<br />
-      UI/UX / Front-End Developer 
+      Lead Game Developer 
     </td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
       Gabrielle Schwan<br />
       (<a href="mailto:gs85709n@pace.edu">gs85709n@pace.edu</a>)<br />
       (<a href="mailto:another email">another email</a>)<br />
-      Developer
+      UI/UX Developer
     </td>
   </tr>
 </table>
