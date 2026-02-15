@@ -27,7 +27,7 @@ A description what the project is.
       (<a href="mailto:ap08838n@pace.edu">ap08838n@pace.edu</a>)<br />
       Project Manager / QA Engineer
     </td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
+    <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Shariah.jpeg" width="250"><br />
       Shariah Allen<br />
       (<a href="mailto:sa37904n@pace.edu">sa37904n@pace.edu</a>)<br />
       (<a href="mailto:another email">another email</a>)<br />
