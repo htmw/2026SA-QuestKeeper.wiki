@@ -1,48 +1,137 @@
-# QuestKeeper Wiki - Pace University Capstone Project
+# QuestKeeper - Pace University Capstone Project
+
+***
+
 
 # Project Description
 
-This project uses artificial intelligence to recommend items to users based on preferences.
+A description what the project is.
+
+***
+
 
 # Team Members
-Anthony Piombino - (position)
-ap08838n@pace.edu
 
-Inna Ivaschenko - (position)
-ii67947n@pace.edu
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="Link to your teammate photo on github" width="250"><br />
+      Inna Ivashchenko<br />
+      (<a href="mailto:ii67947n@pace.edu">ii67947n@pace.edu</a>)<br />
+      (<a href="mailto:innaivashchenko.ny@gmail.com">innaivashchenko.ny@gmail.com</a>)<br />
+      Developer
+    </td>
+    <td align="center" valign="center">
+      <img src="Link to your teammate photo on github" width="250"><br /> 
+      Anthony Piombino<br />
+      (<a href="mailto:ap08838n@pace.edu">ap08838n@pace.edu</a>)<br />
+      (<a href="mailto:another email">another email</a>)<br />
+      Developer
+    </td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
+      Shariah Allen<br />
+      (<a href="mailto:sa37904n@pace.edu">sa37904n@pace.edu</a>)<br />
+      (<a href="mailto:another email">another email</a>)<br />
+      Developer
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
+      Johnny Brayman<br />
+      (<a href="jb68151n@pace.edu">jb68151n@pace.edu</a>)<br />
+      (<a href="mailto:another email">another email</a>)<br />
+      Developer
+    </td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
+      Gabrielle Schwan<br />
+      (<a href="mailto:gs85709n@pace.edu">gs85709n@pace.edu</a>)<br />
+      (<a href="mailto:another email">another email</a>)<br />
+      Developer
+    </td>
+  </tr>
+</table>
 
-Johnny Brayman - (position)
-jb68151n@pace.edu
+***
 
-Shariah Allen - (position)
-sa37904n@pace.edu
-
-Gabrielle Schwan - (position)
-gs85709n@pace.edu
 
 # Project Design
 
+
+An overview of how you are going to implement this project goes here
+
+We can describe it or insert the picture/s
+
+***
+
+
 # Languages and Tools
 
-MAY NOT ALL APPLY 
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <h2>Programing Languages And Environments</h2><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="120" height="120"/><br />
+      JAVA<br />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+      <h2>Databases</h2><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="120" height="120"/><br />
+      PostgreSQL<br />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+      <h2>Tools</h2><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="120" height="120"/><br />
+      GitHub<br />
+    </td>
+  </tr>
+</table>
 
-## Programming Languages and Frameworks
-Javascript? react? openai?
-
-## Algorithms
-
-## Databases
-mongodb? amazon s3?
-
-## Tools
-slack? vscode? github? jira? figma?
-
-# Project Deliverables
-
-## Sprint 0
-
-0a. [Watch Deliverable 0 Presentation Video](YOUTUBE HERE) | [Click here to download mp4 file](GITHUB MP4 LINK HERE)<br>
-
-0b. [View Deliverable 0 Presentation Slides as PDF](GITHUB PDF LINK HERE) | [Download Deliverable 0 Presentation Slides as PowerPoint](GITHUB PPT LINK HERE) <br>
+For icons please refer - https://devicon.dev 
+ 
+***
 
 
+# CS691 - Fall 2026 Deliverables
+
+
+## Presentations (Sprint Reviews)
+
+### Sprint 0
+
+1. [Watch Deliverable 0 Presentation Video]() /*link to youtube*/ | [Click here to download mp4 File]() /*link to github*/ <br /> 
+  1a. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>  /*link to github*/ <br />
+  1b. [View Deliverable 0 Presentation Slides as PDF]() /*link to github*/ <br /> 
+
+
+## Sprint Planning
+
+### Sprint 1
+
+[Watch Deliverable 1 Sprint Planning Video]() /*link to youtube*/ | [Click here to download mp4 file]()/*link to github*/
+
+
+## Retrospectives
+
+### Sprint 0
+
+[Watch Sprint 0 Retrospective]() /*link to youtube*/ | [Click here to download mp4 File]() /*link to github*/
+
+## Team Working Agreement
+
+[Team Working Agreement as PDF]() | [Team Working Agreement as Word Document]()</a> /*links to github*/
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
