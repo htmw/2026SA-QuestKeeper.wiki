@@ -32,7 +32,7 @@ A description what the project is.
       Shariah Allen<br />
       (<a href="mailto:sa37904n@pace.edu">sa37904n@pace.edu</a>)<br />
       (<a href="mailto:another email">another email</a>)<br />
-      Developer
+      QA Engineer / Developer
     </td>
   </tr>
   <tr>
