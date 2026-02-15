@@ -74,6 +74,8 @@ We can describe it or insert the picture/s
       <h2>Programing Languages And Environments</h2><br />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/><br />
       Python<br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" title="csharp" alt="csharp" width="120" height="120"/><br />
+      C#<br />
     </td>
   </tr>
   <tr>
