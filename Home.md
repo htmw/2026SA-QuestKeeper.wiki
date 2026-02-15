@@ -25,7 +25,6 @@ A description what the project is.
       <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Anthony.jpg" height="300" width="150"><br />
       Anthony Piombino<br />
       (<a href="mailto:ap08838n@pace.edu">ap08838n@pace.edu</a>)<br />
-      (<a href="mailto:another email">another email</a>)<br />
       Developer
     </td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
