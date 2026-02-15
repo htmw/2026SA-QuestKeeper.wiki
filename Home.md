@@ -43,6 +43,6 @@ slack? vscode? github? jira? figma?
 
 0a. [Watch Deliverable 0 Presentation Video](YOUTUBE HERE) | [Click here to download mp4 file](GITHUB MP4 LINK HERE)<br>
 
-### 0b. [View Deliverable 0 Presentation Slides as PDF](GITHUB PDF LINK HERE) | [Download Deliverable 0 Presentation Slides as PowerPoint](GITHUB PPT LINK HERE)
+0b. [View Deliverable 0 Presentation Slides as PDF](GITHUB PDF LINK HERE) | [Download Deliverable 0 Presentation Slides as PowerPoint](GITHUB PPT LINK HERE) <br>
 
 
