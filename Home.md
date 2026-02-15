@@ -40,7 +40,7 @@ A description what the project is.
       Johnny Brayman<br />
       (<a href="jb68151n@pace.edu">jb68151n@pace.edu</a>)<br />
       (<a href="mailto:another email">another email</a>)<br />
-      Developer
+      UI/UX / Front-End Developer 
     </td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
       Gabrielle Schwan<br />
