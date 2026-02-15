@@ -1,5 +1,8 @@
 # QuestKeeper - Pace University Capstone Project
 
+<td align="center" valign="center">
+      <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/QuestKeeper.png" height="300" width="250"><br />
+
 ***
 
 
