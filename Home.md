@@ -15,7 +15,7 @@ A description what the project is.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="Link to your teammate photo on github" width="250"><br />
+      <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Inna.jpg" width="250"><br />
       Inna Ivashchenko<br />
       (<a href="mailto:ii67947n@pace.edu">ii67947n@pace.edu</a>)<br />
       (<a href="mailto:innaivashchenko.ny@gmail.com">innaivashchenko.ny@gmail.com</a>)<br />
