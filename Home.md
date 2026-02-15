@@ -36,3 +36,5 @@ mongodb? amazon s3?
 
 ## Tools
 slack? vscode? github? jira? figma?
+
+# Application Manual
