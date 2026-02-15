@@ -34,7 +34,7 @@ A description what the project is.
       Shariah Allen<br />
       (<a href="mailto:sa37904n@pace.edu">sa37904n@pace.edu</a>)<br />
       (<a href="mailto:shariahmallen@gmail.com">shariahmallen@gmail.com</a>)<br />
-      Game Developer and AI Engineer
+      Game Developer / AI Engineer
     </td>
   </tr>
   <tr>
