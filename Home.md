@@ -72,8 +72,8 @@ We can describe it or insert the picture/s
   <tr>
     <td align="center" valign="center">
       <h2>Programing Languages And Environments</h2><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="120" height="120"/><br />
-      JAVA<br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/><br />
+      Python<br />
     </td>
   </tr>
   <tr>
