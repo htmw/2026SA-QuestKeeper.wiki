@@ -124,7 +124,7 @@ For icons please refer - https://devicon.dev
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF]() | [Team Working Agreement as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Team_Working_Agreement.docx)</a> /*links to github*/
+[Team Working Agreement as PDF]() | [Team Working Agreement as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Team_Working_Agreement.docx) /*links to github*/
 
 ***
 
