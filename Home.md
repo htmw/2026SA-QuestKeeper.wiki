@@ -19,7 +19,7 @@ A description what the project is.
       Inna Ivashchenko<br />
       (<a href="mailto:ii67947n@pace.edu">ii67947n@pace.edu</a>)<br />
       (<a href="mailto:innaivashchenko.ny@gmail.com">innaivashchenko.ny@gmail.com</a>)<br />
-      Developer
+      Project Manager / Developer
     </td>
     <td align="center" valign="center">
       <img src="Link to your teammate photo on github" width="250"><br /> 
