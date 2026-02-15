@@ -95,7 +95,7 @@ For icons please refer - https://devicon.dev
 ***
 
 
-# Deliverables
+# CS691 Deliverables
 
 
 ## Presentations (Sprint Reviews)
