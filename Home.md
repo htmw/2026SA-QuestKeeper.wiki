@@ -132,7 +132,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 1
 
-[Watch Deliverable 1 Sprint Planning Video]() /*link to youtube*/ | [Click here to download mp4 file]()/*link to github*/
+[Watch Deliverable 1 Sprint Planning Video]() /*NOT YET READY*/ | [Click here to download mp4 file]()/*NOT YET READY*/
 
 
 ## Retrospectives
