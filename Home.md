@@ -125,7 +125,7 @@ For icons please refer - https://devicon.dev
 
 1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=CZyc98D6AeE) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/PresentationSprint0.mp4) <br /> 
   1a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a> <br />
-  1b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf">Download Deliverable 0 Presentation Slides as PDF</a>() <br /> 
+  1b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf">Download Deliverable 0 Presentation Slides as PDF</a> <br /> 
 
 
 ## Sprint Planning
