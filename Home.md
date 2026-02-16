@@ -49,7 +49,7 @@
       (<a href="mailto:jhbrayman@gmail.com">jhbrayman@gmail.com</a>)<br />
       Lead Game Developer 
     </td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />
+    <td align="center" valign="center"><img src="Link to![alt](url) your teammate photo on github" width="250"><br />
       Gabrielle Schwan<br />
       (<a href="mailto:gs85709n@pace.edu">gs85709n@pace.edu</a>)<br />
       (<a href="mailto:another email">another email</a>)<br />
