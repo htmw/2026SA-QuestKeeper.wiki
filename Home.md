@@ -139,7 +139,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 0
 
-[Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=BXW-HfLy2Tg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/RetrospectiveSprint0.mp4) /*link to github*/
+[Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=BXW-HfLy2Tg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/RetrospectiveSprint0.mp4)
 
 ## Team Working Agreement
 
