@@ -124,8 +124,8 @@ For icons please refer - https://devicon.dev
 ### Sprint 0
 
 1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=CZyc98D6AeE) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/PresentationSprint0.mp4) <br /> 
-  1a. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a> <br />
-  1b. [View Deliverable 0 Presentation Slides as PDF]() /*link to github*/ <br /> 
+  1a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a> <br />
+  1b. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf) /*link to github*/ <br /> 
 
 
 ## Sprint Planning
@@ -151,8 +151,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/Persona1.pdf)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/Persona2.pdf)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/Persona3.pdf)
