@@ -8,7 +8,7 @@
 
 # Project Description
 
-<br />This is a web-based game with selects a difficulty level by the player moves​. The system provides a user-friendly interface for user enter,  compute the game progress, and tally up output results of game, displaying the final results at the end of the game.
+<br />This is a web-based game where the user selects a difficulty level to match their skill level​. The system provides a user-friendly interface for the user to enter,  compute the game progress, and tally up output results of the game. The final results are displayed at the end of the game.
 <br />Three levels  range by: 
 1. Easy: Mostly random or suboptimal.
 2. Medium: Basic strategy with a little randomness​.
