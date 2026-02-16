@@ -33,6 +33,7 @@
       <img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Anthony.jpg" height="300" width="150"><br />
       Anthony Piombino<br />
       (<a href="mailto:ap08838n@pace.edu">ap08838n@pace.edu</a>)<br />
+      (<a href="mailto:anthonypiom@gmail.com">anthonypiom@gmail.com</a>)<br />
       Project Manager / QA Engineer
     </td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Images/Team_Member/Shariah.jpeg" width="250"><br />
