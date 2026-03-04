@@ -129,7 +129,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 1
 
-[Watch Deliverable 1 Sprint Planning Video]() /*NOT YET READY*/ | [Click here to download mp4 file]()/*NOT YET READY*/
+[Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file]()
 
 
 ## Retrospectives
