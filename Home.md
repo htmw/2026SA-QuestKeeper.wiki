@@ -153,3 +153,15 @@ For icons please refer - https://devicon.dev
 [Persona 2](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/Persona2.pdf)
 <br/> 
 [Persona 3](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/Persona3.pdf)
+
+## User Stories w/ Acceptance Critera
+[View User Stories Spreadsheet as PDF]()
+<br/>
+[View User Stories Spreadsheet as Excel Workbook]()
+<br/>
+
+## Application Test Cases
+[View Test Cases Spreadsheet as PDF]()
+<br/>
+[View Test Cases Spreadsheet as Excel Workbook]()
+<br/>
