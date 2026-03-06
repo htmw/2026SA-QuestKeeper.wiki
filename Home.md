@@ -120,9 +120,18 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 0
 
-1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=CZyc98D6AeE) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/PresentationSprint0.mp4) <br /> 
-  1a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a> <br />
-  1b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf">Download Deliverable 0 Presentation Slides as PDF</a> <br /> 
+0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=CZyc98D6AeE) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/PresentationSprint0.mp4) <br /> 
+  0a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a> <br />
+  0b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf">Download Deliverable 0 Presentation Slides as PDF</a> <br /> 
+
+### Sprint 1
+
+1. [Watch Deliverable 1 Presentation Video]() ****youtube link**** | [Click here to download mp4 File]() ****github mp4 link**** <br /> 
+  1a. <a id="raw-url" href="link on github in .pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>****link on github .ppt****<br /> 
+  1b. <a id="raw-url" href="link on github in .pdf">Download Deliverable 1 Presentation Slides as PDF</a> ****link on github .pdf**** <br /> 
+  1c. <a id="raw-url" href="link on github to Prototype">Link to Prototype</a> ****link on github prototype**** <br /> 
+
+
 
 
 ## Sprint Planning
