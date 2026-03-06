@@ -133,7 +133,14 @@ For icons please refer - https://devicon.dev
   1d. [Watch Sprint 1 Demo Video]() ****youtube link**** | [Click here to download mp4 File]() ****github mp4 link < 20min**** <br /> 
   1e. [Sprint 1 Front-End Source Code]() ****link github**** | [Sprint 1 Back-End Source Code]() ****link github**** <br /> 
 
+## Sprint Burndown Chart and Completed Tasks
 
+### Sprint 0 
+<a id="raw-url" href="link on github in .png">Sprint 0 Completed Tasks</a> ****link github**** <br /> 
+
+### Sprint 1
+<a id="raw-url" href="link on github in .png">Sprint 1 Burndown Chart</a> ****link github**** <br /> 
+<a id="raw-url" href="link on github in .png">Sprint 1 Completed Tasks</a> ****link github****  <br /> 
 
 
 ## Sprint Planning
