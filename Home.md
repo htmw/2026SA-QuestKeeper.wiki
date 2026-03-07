@@ -165,6 +165,17 @@ For icons please refer - https://devicon.dev
 
 [Team Working Agreement as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Team_Working_Agreement.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Team_Working_Agreement.docx)
 
+## Architecture Diagrams
+
+[Conceptual Diagram]() **link github**  <br /> 
+[Sequence Diagram]() **link github**  <br /> 
+
+next sprint<br /> 
+
+
+[Class Diagram (UML)]() **link github**  <br /> 
+[Use Case Diagram]() **link github**  <br /> 
+
 ***
 
 
