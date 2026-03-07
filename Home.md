@@ -126,28 +126,29 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video]() ****youtube link**** | [Click here to download mp4 File]() ****github mp4 link**** <br /> 
-  1a. <a id="raw-url" href="link on github in .pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>****link on github .ppt****<br /> 
-  1b. <a id="raw-url" href="link on github in .pdf">Download Deliverable 1 Presentation Slides as PDF</a> ****link on github .pdf**** <br /> 
-  1c. <a id="raw-url" href="link on github to Prototype">Link to Prototype</a> ****link on github prototype**** <br /> 
-  1d. [Watch Sprint 1 Demo Video]() ****youtube link**** | [Click here to download mp4 File]() ****github mp4 link < 20min**** <br /> 
-  1e. [Sprint 1 Front-End Source Code]() ****link github**** | [Sprint 1 Back-End Source Code]() ****link github**** <br /> 
+1. [Watch Deliverable 1 Presentation Video]() **youtube link** | [Click here to download mp4 File]() **github mp4 link** <br /> 
+  1a. <a id="raw-url" href="link on github in .pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>**link on github .ppt**<br /> 
+  1b. <a id="raw-url" href="link on github in .pdf">Download Deliverable 1 Presentation Slides as PDF</a> **link on github .pdf** <br /> 
+  1c. <a id="raw-url" href="link on github to Prototype">Link to Prototype</a>**link on github prototype** <br /> 
+  1d. [Watch Sprint 1 Demo Video]() **youtube link** | [Click here to download mp4 File]() **github mp4 link < 20min** <br /> 
+  1e. [Sprint 1 Front-End Source Code]() **link github** | [Sprint 1 Back-End Source Code]() **link github** <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
 
 ### Sprint 0 
-<a id="raw-url" href="link on github in .png">Sprint 0 Completed Tasks</a> ****link github**** <br /> 
+<a id="raw-url" href="link on github in .png">Sprint 0 Completed Tasks</a> **link github** <br /> 
 
 ### Sprint 1
-<a id="raw-url" href="link on github in .png">Sprint 1 Burndown Chart</a> ****link github**** <br /> 
-<a id="raw-url" href="link on github in .png">Sprint 1 Completed Tasks</a> ****link github****  <br /> 
+<a id="raw-url" href="link on github in .png">Sprint 1 Burndown Chart</a> **link github** <br /> 
+<a id="raw-url" href="link on github in .png">Sprint 1 Completed Tasks</a> **link github**  <br /> 
 
 
 ## Sprint Planning
 
 ### Sprint 1
-
-[Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file]()
+[Watch 1 Sprint Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file]() **youtube and mp4**
+### Sprint 2
+[Watch 2 Sprint Planning Video]() | [Click here to download mp4 file]() **youtube and mp4**
 
 
 ## Retrospectives
@@ -155,6 +156,10 @@ For icons please refer - https://devicon.dev
 ### Sprint 0
 
 [Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=BXW-HfLy2Tg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/RetrospectiveSprint0.mp4)
+
+### Sprint 1
+
+[Watch Sprint 1 Retrospective]() | [Click here to download mp4 File]()**youtube and mp4**
 
 ## Team Working Agreement
 
