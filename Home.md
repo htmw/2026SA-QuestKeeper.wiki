@@ -136,7 +136,7 @@ For icons please refer - https://devicon.dev
 ## Sprint Burndown Chart and Completed Tasks
 
 ### Sprint 0 
-<a id="raw-url" href="link on github in .png">Sprint 0 Completed Tasks</a> **link github** <br /> 
+<a id="raw-url" href="Deliverables/Sprint 1/Completed Tasks Spr 0.jpeg">Sprint 0 Completed Tasks</a> <br /> 
 
 ### Sprint 1
 <a id="raw-url" href="link on github in .png">Sprint 1 Burndown Chart</a> **link github** <br /> 
