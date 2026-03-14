@@ -126,11 +126,11 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video]() **youtube link** | [Click here to download mp4 File]() **github mp4 link** <br /> 
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/2Zj4jThAGmg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Presentation.mp4) <br /> 
   1a. <a id="raw-url" href="link on github in .pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>**link on github .ppt**<br /> 
   1b. <a id="raw-url" href="link on github in .pdf">Download Deliverable 1 Presentation Slides as PDF</a> **link on github .pdf** <br /> 
-  1c. <a id="raw-url" href="link on github to Prototype">Link to Prototype</a>**link on github prototype** <br /> 
-  1d. [Watch Sprint 1 Demo Video]() **youtube link** | [Click here to download mp4 File]() **github mp4 link < 20min** <br /> 
+  1c. <a id="raw-url" href="https://jhbrayman.itch.io/adaptive-arena">Link to Prototype</a>**link on github prototype** <br /> 
+  1d. [Watch Sprint 1 Demo Video](https://youtu.be/nTy2Z9MGvx0) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Demo.mp4) <br /> 
   1e. [Sprint 1 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
@@ -146,7 +146,7 @@ For icons please refer - https://devicon.dev
 ## Sprint Planning
 
 ### Sprint 1
-[Watch 1 Sprint Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file]() **youtube and mp4**
+[Watch 1 Sprint Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Planning.mp4)
 ### Sprint 2
 [Watch 2 Sprint Planning Video]() | [Click here to download mp4 file]() **youtube and mp4**
 
@@ -159,7 +159,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 1
 
-[Watch Sprint 1 Retrospective]() | [Click here to download mp4 File]()**youtube and mp4**
+[Watch Sprint 1 Retrospective](https://youtu.be/8-QA2VN0PXo) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Retro.mp4)
 
 ## Team Working Agreement
 
