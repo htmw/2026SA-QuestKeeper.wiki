@@ -189,9 +189,9 @@ next sprint<br />
 ## User Stories w/ Acceptance Criteria
 
 ### Sprint 1
-[Sprint 1 User Stories Spreadsheet as PDF]() | [Sprint 1 User Stories Spreadsheet as Excel Workbook]() **github excel,pdf**<br/>
+[Sprint 1 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/UserStoriesSprint1.pdf) | [Sprint 1 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/UserStoriesSprint1.xlsx) <br/>
 
 ## Application Test Cases
 
 ### Sprint 1
-[Sprint 1 Test Cases Spreadsheet as PDF]() | [Sprint 1 Test Cases Spreadsheet as Excel Workbook]()  **github excel,pdf**<br/>
+[Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/TestCasesSprint1.pdf) | [Sprint 1 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/TestCasesSprint1.xlsx) <br/>
