@@ -175,11 +175,10 @@ For icons please refer - https://devicon.dev
 
 [Conceptual Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Diagram/CONCEPTUAL%20ARCHITECTURE%20DIAGRAM(Sprint%201).png) <br /> 
 [Sequence Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Sequence%20Diagram.pdf) <br /> 
+[Class Diagram (UML Diagram)]() **github link** <br /> 
 
 next sprint<br /> 
 
-
-[Class Diagram (UML)]() **link github**  <br /> 
 [Use Case Diagram]() **link github**  <br /> 
 
 ***
@@ -197,7 +196,13 @@ next sprint<br />
 ### Sprint 1
 [Sprint 1 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/UserStoriesSprint1.pdf) | [Sprint 1 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/UserStoriesSprint1.xlsx) <br/>
 
+### Sprint 2
+[Sprint 2 User Stories Spreadsheet as PDF]() **github link** | [Sprint 2 User Stories Spreadsheet as Excel Workbook]() **github link** <br/>
+
 ## Application Test Cases
 
 ### Sprint 1
 [Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/TestCasesSprint1.pdf) | [Sprint 1 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/TestCasesSprint1.xlsx) <br/>
+
+### Sprint 2
+[Sprint 2 Test Cases Spreadsheet as PDF]() **github link** | [Sprint 2 Test Cases Spreadsheet as Excel Workbook]() **github link** <br/>
