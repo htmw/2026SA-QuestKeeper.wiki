@@ -164,9 +164,9 @@ For icons please refer - https://devicon.dev
 ## Sprint Planning
 
 ### Sprint 1
-[Watch 1 Sprint Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Planning.mp4)
+[Watch Sprint 1 Planning Video](https://www.youtube.com/watch?v=OwwfXpLhvmU) | [Click here to download mp4 file](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Planning.mp4)
 ### Sprint 2
-[Watch 2 Sprint Planning Video]() | [Click here to download mp4 file]() **youtube and mp4**
+[Watch Sprint 2 Planning Video]() | [Click here to download mp4 file]() **youtube and github**
 
 
 ## Retrospectives
@@ -181,7 +181,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 2
 
-[Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()  **youtube and mp4**
+[Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()  **youtube and github**
 
 ## Team Working Agreement
 
