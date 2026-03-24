@@ -139,6 +139,15 @@ For icons please refer - https://devicon.dev
   1d. [Watch Sprint 1 Demo Video](https://youtu.be/nTy2Z9MGvx0) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Demo.mp4) <br /> 
   1e. [Sprint 1 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
+### Sprint 2
+
+2. [Watch Deliverable 2 Presentation Video]() **youtube link** | [Click here to download mp4 File]() **github link** <br /> 
+  2a. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a> **github link**<br /> 
+  2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PDF</a> **github link** <br /> 
+  2c. <a id="raw-url" href="">Link to Prototype</a> **github link** <br /> 
+  2d. [Watch Sprint 2 Demo Video]() **youtube link** | [Click here to download mp4 File]() **github link** <br /> 
+  2e. [Sprint 2 Source Code]() **github link** <br /> 
+
 ## Sprint Burndown Chart and Completed Tasks
 
 ### Sprint 0 
@@ -148,6 +157,9 @@ For icons please refer - https://devicon.dev
 <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Burndown%20chart%20Sp1.jpeg">Sprint 1 Burndown Chart</a> <br /> 
 <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Completed%20tasks%20Sp1.pdf">Sprint 1 Completed Tasks</a> <br /> 
 
+### Sprint 2
+<a id="raw-url" href="">Sprint 2 Burndown Chart</a> **github link** <br /> 
+<a id="raw-url" href="">Sprint 2 Completed Tasks</a> **github link** <br /> 
 
 ## Sprint Planning
 
@@ -166,6 +178,10 @@ For icons please refer - https://devicon.dev
 ### Sprint 1
 
 [Watch Sprint 1 Retrospective](https://youtu.be/8-QA2VN0PXo) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Retro.mp4)
+
+### Sprint 2
+
+[Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()  **youtube and mp4**
 
 ## Team Working Agreement
 
