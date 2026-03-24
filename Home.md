@@ -111,8 +111,14 @@ menu when one character reaches zero.​
 For icons please refer - https://devicon.dev 
  
 ***
+# Adaptive Arena - Final Artifacts
 
+## Application Manuals
 
+### Adaptive Arena - Technical Paper
+
+[View Technical Paper as PDF]() **link pdf github** | [Download Technical Paper as Word Document]() **link word github** <br/>
+***
 # CS691 Deliverables
 
 
