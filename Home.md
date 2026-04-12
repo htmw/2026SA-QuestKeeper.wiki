@@ -158,7 +158,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 2
 <a id="raw-url" href="">Sprint 2 Burndown Chart</a> **github link** <br /> 
-<a id="raw-url" href="">Sprint 2 Completed Tasks</a> **github link** <br /> 
+<a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Copmleted%20Tasks%20Sprint%202%20pdf.pdf">Sprint 2 Completed Tasks</a> <br /> 
 
 ## Sprint Planning
 
