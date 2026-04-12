@@ -144,9 +144,8 @@ For icons please refer - https://devicon.dev
 2. [Watch Deliverable 2 Presentation Video]() **youtube link** | [Click here to download mp4 File]() **github link** <br /> 
   2a. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a> **github link**<br /> 
   2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PDF</a> **github link** <br /> 
-  2c. <a id="raw-url" href="">Link to Prototype</a> **github link** <br /> 
-  2d. [Watch Sprint 2 Demo Video]() **youtube link** | [Click here to download mp4 File]() **github link** <br /> 
-  2e. [Sprint 2 Source Code]() **github link** <br /> 
+  2c. [Watch Sprint 2 Demo Video]() **youtube link** | [Click here to download mp4 File]() **github link** <br /> 
+  2d. [Sprint 2 Source Code]() **github link** <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
 
