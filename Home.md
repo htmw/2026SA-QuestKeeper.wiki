@@ -212,7 +212,7 @@ next sprint<br />
 [Sprint 1 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/UserStoriesSprint1.pdf) | [Sprint 1 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/UserStoriesSprint1.xlsx) <br/>
 
 ### Sprint 2
-[Sprint 2 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Sprint2UserStories.pdf) | [Sprint 2 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Sprint2UserStories.xlsx) <br/>
+[Sprint 2 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2UserStories.pdf) | [Sprint 2 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2UserStories.xlsx) <br/>
 
 ## Application Test Cases
 
@@ -220,4 +220,4 @@ next sprint<br />
 [Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/TestCasesSprint1.pdf) | [Sprint 1 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/TestCasesSprint1.xlsx) <br/>
 
 ### Sprint 2
-[Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Sprint2TestCases.pdf) | [Sprint 2 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Sprint2TestCases.xlsx) <br/>
+[Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2TestCases.pdf) | [Sprint 2 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2TestCases.xlsx) <br/>
