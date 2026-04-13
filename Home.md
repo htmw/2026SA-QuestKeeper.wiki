@@ -141,11 +141,11 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 2
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=OO4WYOzkOlA) | [Click here to download mp4 File]() <br /> 
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=OO4WYOzkOlA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Presentation.mp4) <br /> 
   2a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a> <br /> 
   2b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pdf">Download Deliverable 2 Presentation Slides as PDF</a> <br /> 
-  2c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=8yX_1vmwHqA) | [Click here to download mp4 File]() <br /> 
-  2d. [Sprint 2 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) **github link** <br /> 
+  2c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=8yX_1vmwHqA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Demo.mp4) <br /> 
+  2d. [Sprint 2 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
 
@@ -180,7 +180,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 2
 
-[Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()  **youtube and github**
+[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wZh4ZOOOgYw) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Retro.mp4)
 
 ## Team Working Agreement
 
