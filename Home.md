@@ -180,7 +180,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 2
 
-[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wZh4ZOOOgYw) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Retro.mp4)
+[Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wZh4ZOOOgYw) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Retrospective%20Presentation%20-%20QuestKeeper_1080p.mp4)
 
 ## Team Working Agreement
 
