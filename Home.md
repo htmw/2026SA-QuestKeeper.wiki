@@ -167,7 +167,7 @@ For icons please refer - https://devicon.dev
 ### Sprint 2
 [Watch Sprint 2 Planning Video](https://youtu.be/utUGCEjoEnE) | [Click here to download mp4 file](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Sprint02_Planning.mp4)
 ### Sprint 3
-[Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Ku1D7GMYYCs) | [Click here to download mp4 file]()
+[Watch Sprint 3 Planning Video](https://www.youtube.com/watch?v=Ku1D7GMYYCs) | [Click here to download mp4 file](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint%203%20Planning%20Video%20-%20QuestKeeper_1080p.mp4)
 
 ## Retrospectives
 
