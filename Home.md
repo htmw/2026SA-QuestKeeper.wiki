@@ -115,9 +115,9 @@ For icons please refer to https://devicon.dev
 
 ## Final MVP Demo
 
-## Application Manuals
-
 [Watch MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+
+## Application Manuals
 
 ### User Manual
 
