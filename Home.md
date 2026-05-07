@@ -108,12 +108,24 @@ menu when one character reaches zero.​
   </tr>
 </table>
 
-For icons please refer - https://devicon.dev 
+For icons please refer to https://devicon.dev 
  
 ***
 # Adaptive Arena - Final Artifacts
 
+## Final MVP Demo
+
 ## Application Manuals
+
+[Watch MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+
+### User Manual
+
+[View User Manual as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+
+### Deployment Manual
+
+[View Deployment Manual as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
 
 ### Adaptive Arena - Technical Paper
 
