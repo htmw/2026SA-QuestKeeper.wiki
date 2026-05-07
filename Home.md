@@ -194,12 +194,6 @@ For icons please refer - https://devicon.dev
 [Class Diagram (UML Diagram)](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/UML%20Diagram.jpeg) <br /> 
 [Use Case Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/usecase.png) <br /> 
 
-next sprint<br /> 
-
-[Use Case Diagram]() **link github**  <br /> 
-
-***
-
 # Additional Project Artifacts
 
 ## Product Personas
