@@ -192,7 +192,7 @@ For icons please refer - https://devicon.dev
 [Conceptual Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Diagram/CONCEPTUAL%20ARCHITECTURE%20DIAGRAM(Sprint%201).png) <br /> 
 [Sequence Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/Sequence%20Diagram.pdf) <br /> 
 [Class Diagram (UML Diagram)](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/UML%20Diagram.jpeg) <br /> 
-[Use Case Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/usecase.png) <br /> 
+[Use Case Diagram](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/usecase.pdf) <br /> 
 
 # Additional Project Artifacts
 
