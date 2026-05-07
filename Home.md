@@ -138,34 +138,34 @@ For icons please refer to https://devicon.dev
 
 ### Sprint 0
 
-0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=CZyc98D6AeE) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/PresentationSprint0.mp4) <br /> 
-  0a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a> <br />
-  0b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf">Download Deliverable 0 Presentation Slides as PDF</a> <br /> 
+0. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=CZyc98D6AeE) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/PresentationSprint0.mp4) <br /> 
+  0a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a> <br />
+  0b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_0/CS-691 QuestKeeper Sprint 0.pdf">Download Deliverable 1 Presentation Slides as PDF</a> <br /> 
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/2Zj4jThAGmg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Presentation.mp4) <br /> 
-  1a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/CS-691%20QuestKeeper%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a> <br /> 
-  1b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/CS-691%20QuestKeeper%20Sprint%201.pdf">Download Deliverable 1 Presentation Slides as PDF</a> <br /> 
+1. [Watch Deliverable 2 Presentation Video](https://youtu.be/2Zj4jThAGmg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Presentation.mp4) <br /> 
+  1a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/CS-691%20QuestKeeper%20Sprint%201.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a> <br /> 
+  1b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/CS-691%20QuestKeeper%20Sprint%201.pdf">Download Deliverable 2 Presentation Slides as PDF</a> <br /> 
   1c. <a id="raw-url" href="https://jhbrayman.itch.io/adaptive-arena">Link to Prototype</a> <br /> 
   1d. [Watch Sprint 1 Demo Video](https://youtu.be/nTy2Z9MGvx0) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Demo.mp4) <br /> 
   1e. [Sprint 1 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
 ### Sprint 2
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=OO4WYOzkOlA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Deliverable%20Presentation%20-%20QuestKeeper_1080p.mp4) <br /> 
-  2a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a> <br /> 
-  2b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pdf">Download Deliverable 2 Presentation Slides as PDF</a> <br /> 
+2. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=OO4WYOzkOlA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Deliverable%20Presentation%20-%20QuestKeeper_1080p.mp4) <br /> 
+  2a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a> <br /> 
+  2b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pdf">Download Deliverable 3 Presentation Slides as PDF</a> <br /> 
   2c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=8yX_1vmwHqA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Demo%20-%20QuestKeeper_1080p.mp4) <br /> 
   2d. [Sprint 2 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
 ### Sprint 3
 
-2. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]() <br /> 
-  2a. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a> <br /> 
-  2b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PDF</a> <br /> 
-  2c. [Watch Sprint 3 Demo Video]() | [Click here to download mp4 File]() <br /> 
-  2d. [Sprint 3 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
+2. [Watch Deliverable 4 Presentation Video]() | [Click here to download mp4 File]() <br /> 
+  2a. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a> <br /> 
+  2b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PDF</a> <br /> 
+  2c. [Watch MVP Demo Video]() | [Click here to download mp4 File]() <br /> 
+  2d. [MVP Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
 
