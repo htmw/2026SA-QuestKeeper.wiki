@@ -115,21 +115,21 @@ For icons please refer to https://devicon.dev
 
 ## Final MVP Demo
 
-[Watch MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+[Watch MVP Demo]() | [Download MVP Demo]() <br/>
 
 ## Application Manuals
 
 ### User Manual
 
-[View User Manual as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+[View User Manual as PDF]() | [Download User Manual as Word Document]() <br/>
 
 ### Deployment Manual
 
-[View Deployment Manual as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]() <br/>
 
 ### Adaptive Arena - Technical Paper
 
-[View Technical Paper as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/QuestKeepers_Technical_Paper.docx) <br/>
+[View Technical Paper as PDF]() | [Download Technical Paper as Word Document]() <br/>
 ***
 # CS691 Deliverables
 
@@ -159,6 +159,14 @@ For icons please refer to https://devicon.dev
   2c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=8yX_1vmwHqA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Demo%20-%20QuestKeeper_1080p.mp4) <br /> 
   2d. [Sprint 2 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
 
+### Sprint 3
+
+2. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]() <br /> 
+  2a. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a> <br /> 
+  2b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PDF</a> <br /> 
+  2c. [Watch Sprint 3 Demo Video]() | [Click here to download mp4 File]() <br /> 
+  2d. [Sprint 3 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
+
 ## Sprint Burndown Chart and Completed Tasks
 
 ### Sprint 0 
@@ -171,6 +179,10 @@ For icons please refer to https://devicon.dev
 ### Sprint 2
 <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Burndown%20Chart%20Sprint2%20for%20Github.jpeg">Sprint 2 Burndown Chart</a> <br /> 
 <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Copmleted%20Tasks%20Sprint%202%20pdf.pdf">Sprint 2 Completed Tasks</a> <br /> 
+
+### Sprint 3
+<a id="raw-url" href="">Sprint 3 Burndown Chart</a> <br /> 
+<a id="raw-url" href="">Sprint 3 Completed Tasks</a> <br /> 
 
 ## Sprint Planning
 
@@ -194,6 +206,10 @@ For icons please refer to https://devicon.dev
 ### Sprint 2
 
 [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=wZh4ZOOOgYw) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Retrospective%20Presentation%20-%20QuestKeeper_1080p.mp4)
+
+### Sprint 3
+
+[Watch Sprint 3 Retrospective]() | [Click here to download mp4 File]()
 
 ## Team Working Agreement
 
@@ -222,6 +238,9 @@ For icons please refer to https://devicon.dev
 ### Sprint 2
 [Sprint 2 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2UserStories.pdf) | [Sprint 2 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2UserStories.xlsx) <br/>
 
+### Sprint 3
+[Sprint 3 User Stories Spreadsheet as PDF]() | [Sprint 3 User Stories Spreadsheet as Excel Workbook]() <br/>
+
 ## Application Test Cases
 
 ### Sprint 1
@@ -229,3 +248,6 @@ For icons please refer to https://devicon.dev
 
 ### Sprint 2
 [Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2TestCases.pdf) | [Sprint 2 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2TestCases.xlsx) <br/>
+
+### Sprint 3
+[Sprint 3 Test Cases Spreadsheet as PDF]() | [Sprint 3 Test Cases Spreadsheet as Excel Workbook]() <br/>
