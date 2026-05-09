@@ -125,7 +125,7 @@ For icons please refer to https://devicon.dev
 
 ### Deployment Manual
 
-[View Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]() <br/>
+[View Deployment Manual as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Adaptive_Arena_Deployment_Manual.docx) <br/>
 
 ### Adaptive Arena - Technical Paper
 
