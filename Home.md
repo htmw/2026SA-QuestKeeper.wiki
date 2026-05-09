@@ -129,7 +129,7 @@ For icons please refer to https://devicon.dev
 
 ### Adaptive Arena - Technical Paper
 
-[View Technical Paper as PDF]() | [Download Technical Paper as Word Document]() <br/>
+[View Technical Paper as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/QuestKeepers_Technical_Paper_Final.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/QuestKeepers_Technical_Paper_Final.docx) <br/>
 ***
 # CS691 Deliverables
 
