@@ -149,7 +149,7 @@ For icons please refer to https://devicon.dev
   1b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/CS-691%20QuestKeeper%20Sprint%201.pdf">Download Deliverable 2 Presentation Slides as PDF</a> <br /> 
   1c. <a id="raw-url" href="https://jhbrayman.itch.io/adaptive-arena">Link to Prototype</a> <br /> 
   1d. [Watch Sprint 1 Demo Video](https://youtu.be/nTy2Z9MGvx0) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint%201/QuestKeepers_Sprint01_Demo.mp4) <br /> 
-  1e. [Sprint 1 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
+  1e. [Sprint 1 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scenes) <br /> 
 
 ### Sprint 2
 
@@ -157,7 +157,7 @@ For icons please refer to https://devicon.dev
   2a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a> <br /> 
   2b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2PPT.pdf">Download Deliverable 3 Presentation Slides as PDF</a> <br /> 
   2c. [Watch Sprint 2 Demo Video](https://www.youtube.com/watch?v=8yX_1vmwHqA) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint%202%20Demo%20-%20QuestKeeper_1080p.mp4) <br /> 
-  2d. [Sprint 2 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
+  2d. [Sprint 2 Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/ProjectSettings) <br /> 
 
 ### Sprint 3
 
