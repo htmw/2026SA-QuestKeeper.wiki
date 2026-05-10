@@ -115,7 +115,7 @@ For icons please refer to https://devicon.dev
 
 ## Final MVP Demo
 
-[Watch MVP Demo](https://youtu.be/REVLRbqFsXI) | [Download MVP Demo]() | [Play Demo](https://jhbrayman.itch.io/adaptive-arena)<br/>
+[Watch MVP Demo](https://youtu.be/REVLRbqFsXI) | [Download MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint%203%20Demo%20-%20QuestKeeper.mp4) | [Play Demo](https://jhbrayman.itch.io/adaptive-arena)<br/>
 
 ## Application Manuals
 
@@ -164,7 +164,7 @@ For icons please refer to https://devicon.dev
 2. [Watch Deliverable 4 Presentation Video](https://youtu.be/xWy677r0GAg) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint%203%20Deliverable%20Presentation%20-%20QuestKeeper.mp4) <br /> 
   2a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint_3_PPT.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a> <br /> 
   2b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint_3_PPT.pdf">Download Deliverable 4 Presentation Slides as PDF</a> <br /> 
-  2c. [Watch MVP Demo Video](https://youtu.be/REVLRbqFsXI) | [Click here to download mp4 File]() <br /> 
+  2c. [Watch MVP Demo Video](https://youtu.be/REVLRbqFsXI) | [Click here to download mp4 File](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint%203%20Demo%20-%20QuestKeeper.mp4) <br /> 
   2d. [MVP Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project) <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
