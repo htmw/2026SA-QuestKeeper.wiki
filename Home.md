@@ -182,7 +182,7 @@ For icons please refer to https://devicon.dev
 
 ### Sprint 3
 <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/BurnDownChart_Sprint3.jpeg">Sprint 3 Burndown Chart</a> <br /> 
-<a id="raw-url" href="">Sprint 3 Completed Tasks</a> <br /> 
+<a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/CompletedTask_Sprint3.jpeg">Sprint 3 Completed Tasks</a> <br /> 
 
 ## Sprint Planning
 
