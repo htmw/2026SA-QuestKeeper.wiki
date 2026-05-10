@@ -115,7 +115,7 @@ For icons please refer to https://devicon.dev
 
 ## Final MVP Demo
 
-[Watch MVP Demo]() | [Download MVP Demo]() <br/>
+[Watch MVP Demo](https://youtu.be/REVLRbqFsXI) | [Download MVP Demo]() <br/>
 
 ## Application Manuals
 
