@@ -165,7 +165,7 @@ For icons please refer to https://devicon.dev
   2a. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint_3_PPT.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a> <br /> 
   2b. <a id="raw-url" href="https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint_3_PPT.pdf">Download Deliverable 4 Presentation Slides as PDF</a> <br /> 
   2c. [Watch MVP Demo Video](https://youtu.be/REVLRbqFsXI) | [Click here to download mp4 File]() <br /> 
-  2d. [MVP Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project/Scripts) <br /> 
+  2d. [MVP Source Code](https://github.com/htmw/2026SA-QuestKeeper/tree/main/Assets/_Project) <br /> 
 
 ## Sprint Burndown Chart and Completed Tasks
 
