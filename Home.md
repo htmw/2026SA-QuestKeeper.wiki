@@ -116,6 +116,7 @@ For icons please refer to https://devicon.dev
 ## Final MVP Demo
 
 [Watch MVP Demo](https://youtu.be/REVLRbqFsXI) | [Download MVP Demo]() <br/>
+[Play Demo](https://jhbrayman.itch.io/adaptive-arena)
 
 ## Application Manuals
 
