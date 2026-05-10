@@ -209,7 +209,7 @@ For icons please refer to https://devicon.dev
 
 ### Sprint 3
 
-[Watch Sprint 3 Retrospective]() | [Click here to download mp4 File]()
+[Watch Sprint 3 Retrospective](https://youtu.be/pKtJD1iu1a0) | [Click here to download mp4 File]()
 
 ## Team Working Agreement
 
