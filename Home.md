@@ -121,7 +121,7 @@ For icons please refer to https://devicon.dev
 
 ### User Manual
 
-[View User Manual as PDF]() | [Download User Manual as Word Document]() <br/>
+[View User Manual as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Adaptive_Arena_User_Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Adaptive_Arena_User_Manual.docx) <br/>
 
 ### Deployment Manual
 
