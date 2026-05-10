@@ -250,4 +250,4 @@ For icons please refer to https://devicon.dev
 [Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2TestCases.pdf) | [Sprint 2 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2TestCases.xlsx) <br/>
 
 ### Sprint 3
-[Sprint 3 Test Cases Spreadsheet as PDF]() | [Sprint 3 Test Cases Spreadsheet as Excel Workbook]() <br/>
+[Sprint 3 Test Cases Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint3TestCases.pdf) | [Sprint 3 Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint3TestCases.xlsx) <br/>
