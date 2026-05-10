@@ -239,7 +239,7 @@ For icons please refer to https://devicon.dev
 [Sprint 2 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2UserStories.pdf) | [Sprint 2 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_2/Sprint2UserStories.xlsx) <br/>
 
 ### Sprint 3
-[Sprint 3 User Stories Spreadsheet as PDF]() | [Sprint 3 User Stories Spreadsheet as Excel Workbook]() <br/>
+[Sprint 3 User Stories Spreadsheet as PDF](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint3UserStories.pdf) | [Sprint 3 User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint3UserStories.xlsx) <br/>
 
 ## Application Test Cases
 
