@@ -115,7 +115,7 @@ For icons please refer to https://devicon.dev
 
 ## Final MVP Demo
 
-[Watch MVP Demo](https://youtu.be/REVLRbqFsXI) | [Download MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint%203%20Demo%20-%20QuestKeeper.mp4) | [Play Demo](https://jhbrayman.itch.io/adaptive-arena)<br/>
+[Watch MVP Demo](https://youtu.be/REVLRbqFsXI) | [Download MVP Demo](https://github.com/htmw/2026SA-QuestKeeper/blob/main/Deliverables/Sprint_3/Sprint%203%20Demo%20-%20QuestKeeper.mp4) | [Play the Game](https://jhbrayman.itch.io/adaptive-arena)<br/>
 
 ## Application Manuals
 
